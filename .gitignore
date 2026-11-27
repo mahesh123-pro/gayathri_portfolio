@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+*.tsbuildinfo
+test-results/
+playwright-report/
+qa/
+.vercel/
+# Original resume contains private contact information.
+/gayathri_portfolio.pdf
